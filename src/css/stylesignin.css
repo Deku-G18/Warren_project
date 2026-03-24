@@ -1,0 +1,77 @@
+.login-card {
+  background-color: rgba(255, 255, 255, 0.1); /* semi-transparent */
+  backdrop-filter: blur(10px); /* frosted glass effect */
+  padding: 2.5rem 2rem;
+  border-radius: 15px;
+  width: 850px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.loading {
+  color: #00ffff;
+}
+
+.success {
+  color: #4caf50;
+}
+
+.error {
+  color: #ff5555;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #1e90ff;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-form button:hover {
+  background-color: #0077cc;
+}
+
+.footer-text {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.footer-text a {
+  color: #1e90ff;
+  text-decoration: none;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .login-card {
+    width: 1350px;
+    padding: 2rem 1.5rem;
+  }
+}
+
