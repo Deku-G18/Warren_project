@@ -89,7 +89,7 @@ const Addproducts = () => {
           onChange={(e) => setProductDescription(e.target.value)}
           required/> <br />
 
-          <input type="number" 
+          <input type="Number" 
           placeholder='Enter the price of the product'
           className='form-control'
           value={product_cost}
